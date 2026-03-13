@@ -52,9 +52,6 @@ fun MyApp() {
         modifier = Modifier.fillMaxSize()
     ) { innerPadding ->
 
-        var email = remember { mutableStateOf("") }
-        var password = remember { mutableStateOf("") }
-
         Column(
             modifier = Modifier
                 .fillMaxSize()
